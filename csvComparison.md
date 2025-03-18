@@ -17,4 +17,4 @@ Este script permite comparar dos archivos CSV y detectar diferencias entre sus f
 Ejecuta el script y proporciona las rutas de los archivos CSV cuando se te solicite:
 
 ```sh
-python compare_csv.py
+python csvComparison.py
