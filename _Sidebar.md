@@ -1,4 +1,4 @@
-#### [🏠 Inicio](https://github.com/rubpergar/tfg-radiomicas/wiki)
+### [🏠 Inicio](https://github.com/rubpergar/tfg-radiomicas/wiki)
 
 
 ## **Proceso principal**
@@ -12,3 +12,5 @@
 - [🖼️ Lectura DICOM]()
 - [📑 Comparación CSVs]()
 - [📦 Comparación NRRDs]()
+
+##
