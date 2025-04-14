@@ -1,23 +1,14 @@
 # Guía para ejecutar el código
 
-## ✅ Requisitos previos
+## ✅ Preparación del entorno
 
-Antes de ejecutar cualquier script de este repositorio, asegúrate de cumplir con los siguientes pasos:
+Antes de ejecutar cualquier script de este repositorio, asegúrate de haber cumplido todos los pasos de la preparación del entorno descrita en el [README](https://github.com/rubpergar/radiomic_tfg/blob/main/README.md):
 
-1. **Instalar Python**  
-   Descarga e instala la última versión de Python desde [python.org](https://www.python.org/downloads/).  
-   Verifica que esté correctamente instalado ejecutando en terminal o CMD:
-
-   ```bash
-   python --version
-   ```
-
-2. **Preparar el entorno**  
-   Sigue las instrucciones del archivo [README](https://github.com/rubpergar/radiomic_tfg/blob/main/README.md) para:
-   - Clonar el repositorio.
-   - Crear y activar un entorno virtual.
-   - Instalar todas las dependencias necesarias.
-   - Instalar `Plastimatch`.
+- Instalar Python 3.10.9.
+- Instalar Microsoft C++ Build Tools.
+- Clonar el repositorio.
+- Crear entorno virtual e instalar las dependecias.
+- Instalar Plastimatch.
 
 ---
 
