@@ -1,7 +1,7 @@
 ### [🏠 Inicio](https://github.com/rubpergar/tfg-radiomicas/wiki)
 
 
-## **Proceso principal**
+## **Flujo de trabajo principal**
 1. [🧾 Conversión imágenes a NRRD]()  
 2. [📊 Extracción radiómicas]()  
 3. [📂 Preparación datos]()  
