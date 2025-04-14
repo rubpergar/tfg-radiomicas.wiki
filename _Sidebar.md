@@ -2,7 +2,7 @@
 
 
 ## **Flujo de trabajo principal**
-1. [🧾 Conversión imágenes a NRRD]()  
+1. [🧾 Conversión imágenes de DICOM a NRRD]()  
 2. [📊 Extracción radiómicas]()  
 3. [📂 Preparación datos]()  
 4. [📈 Estudio estadístico]()  
