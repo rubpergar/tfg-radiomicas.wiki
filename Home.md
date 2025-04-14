@@ -57,7 +57,7 @@ También puedes ejecutar cualquier script directamente añadiendo un argumento e
 
 | Argumento                | Descripción                                | Enlace a la explicación |
 |:--------------------------:|:--------------------------------------------:|:--------------------------:|
-| `--convert`              | Convertir DICOM a NRRD                     | [Ver más 🧾](./Conversión-imágenes-a-NRRD) |
+| `--convert`              | Convertir DICOM a NRRD                     | [Ver más 🧾](./Conversión-DICOM-NRRD) |
 | `--extract`              | Extraer características radiómicas         | [Ver más 📊](./Extracción-radiómicas) |
 | `--merge-csv`            | Unificar y normalizar CSVs                 | [Ver más 📂](./Preparación-datos) |
 | `--stats`                | Calcular ICC y test de Wilcoxon            | [Ver más 📈](./Estudio-estadístico) |
