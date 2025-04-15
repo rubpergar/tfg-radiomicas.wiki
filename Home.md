@@ -33,9 +33,7 @@ Se abrirá un menú interactivo que te permitirá, ver de forma ordenada, el flu
  </a>
 </div>
 
-> Usando las flechas de dirección (↑ ↓) te podrás mover entre las opciones y con Intro (↵), seleccionar la que desee ejecutar. 
->
-> Dentro de cada script, si haces Ctrl+C, te devolverá al menú inicial.
+> **Nota:** Usando las flechas de dirección (↑ ↓) te podrás mover entre las opciones y con Intro (↵), seleccionar la que desee ejecutar. Dentro de cada script, si haces Ctrl+C, te devolverá al menú inicial.
 
 ---
 
@@ -62,4 +60,4 @@ También puedes ejecutar cualquier script directamente añadiendo un argumento e
 ```bash
 python main.py --extract
 ```
-> De esta forma se ejecutará solamente el código relacionado con la extracción de las características radiómicas.
+De esta forma se ejecutará solamente el código relacionado con la extracción de las características radiómicas.
