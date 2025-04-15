@@ -16,7 +16,6 @@ Antes de ejecutar cualquier script de este repositorio, asegúrate de haber cump
 
 Una vez tengas todo instalado y configurado, puedes ejecutar los scripts de dos formas distintas:
 
----
 
 ### 🖥️ Opción 1: Menú interactivo
 
