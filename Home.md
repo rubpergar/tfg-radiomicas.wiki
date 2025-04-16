@@ -7,7 +7,7 @@ Antes de ejecutar cualquier script de este repositorio, asegúrate de haber cump
 - Instalar Python 3.10.9.
 - Instalar Microsoft C++ Build Tools.
 - Clonar el repositorio.
-- Crear entorno virtual e instalar las dependecias.
+- Crear un entorno virtual e instalar las dependencias.
 - Instalar Plastimatch.
 
 ---
@@ -33,13 +33,13 @@ Se abrirá un menú interactivo que te permitirá, ver de forma ordenada, el flu
  </a>
 </div>
 
-> **Nota:** Usando las flechas de dirección (↑ ↓) te podrás mover entre las opciones y con Intro (↵), seleccionar la que desee ejecutar. Dentro de cada script, si haces Ctrl+C, te devolverá al menú inicial.
+> **Nota:** Usando las flechas de dirección (↑↓) podrás moverte entre las opciones y, con Intro (↵), seleccionar la que desees ejecutar. Dentro de cada script, si haces Ctrl+C, regresarás al menú inicial.
 
 ---
 
 ### ⚙️ Opción 2: Ejecución directa mediante argumentos
 
-También puedes ejecutar cualquier script directamente añadiendo un argumento específico al comando `python main.py`, evitando así tener que ejecutar todo el código de main y teniendo que usar la interfaz. A continuación se listan todos los argumentos disponibles:
+También puedes ejecutar cualquier script directamente añadiendo un argumento específico al comando `python main.py`, evitando así tener que recorrer todo el flujo principal ni usar la interfaz. A continuación se listan todos los argumentos disponibles:
 
 <div align="center">
 
@@ -60,4 +60,32 @@ También puedes ejecutar cualquier script directamente añadiendo un argumento e
 ```bash
 python main.py --extract
 ```
-De esta forma se ejecutará solamente el código relacionado con la extracción de las características radiómicas.
+De esta forma, se ejecutará solamente el código relacionado con la extracción de las características radiómicas.
+
+---
+
+## 🔍 Datos de los Pacientes  
+
+En la carpeta [`data/0.- Archivos originales`](https://github.com/rubpergar/tfg-radiomicas/tree/main/data/0.-%20Archivos%20originales) de este repositorio, encontrarás imágenes correspondientes a **tres pacientes** de la base de datos pública **RIDER-LungCT-Seg**, disponible en [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/).
+
+Estas imágenes han sido extraídas del siguiente estudio:  
+
+> Wee, L., Aerts, H., Kalendralis, P., & Dekker, A. (2020). RIDER Lung CT Segmentation Labels from: Decoding tumour phenotype by noninvasive imaging using a quantitative radiomics approach [Data set]. The Cancer Imaging Archive.  
+> 📎 [https://doi.org/10.7937/tcia.2020.jit9grk8](https://doi.org/10.7937/tcia.2020.jit9grk8) 
+
+
+Esta base de datos contiene imágenes de **31 pacientes** con **NSCLC**, donde se incluyen **escaneos CT (tomografía computarizada) previos al tratamiento**, junto con su respectiva **segmentaciones** del volumen tumoral. Cada paciente ha sido escaneado dos veces con un lapso de 15 minutos. 
+
+En este repositorio, solo dispondremos de tres pacientes con sus dos respectivos escáneres, siendo el `PRE` corespondiente al caso inicial y el `POST` al realizado tras 15 minutos de espera.
+
+> ### ⚠️ Uso de los Datos  
+> 
+> El conjunto de datos **RIDER-LungCT-Seg** se encuentra bajo la licencia **Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0)**. Esto significa que:  
+> 
+> ✔️ **Se permite el uso, distribución y modificación** del contenido, siempre que se otorgue el crédito adecuado a los autores originales.  
+> ❌ **No se permite el uso comercial** del contenido sin permiso explícito de los propietarios de los datos.  
+> 
+> Este material se ha utilizado **exclusivamente con fines educativos y de investigación** en el contexto de esta guía.  
+> 
+> 📜 Más información sobre la licencia:  
+> 🔗 [Creative Commons BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)  
