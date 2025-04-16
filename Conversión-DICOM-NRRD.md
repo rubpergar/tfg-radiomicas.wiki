@@ -130,6 +130,6 @@ Gracias a este proceso, es posible convertir de forma rápida y sencilla todos l
 ## Recursos relacionados
 
 - [Documentación oficial de SimpleITK](https://simpleitk.readthedocs.io/en/master/)
-- [Documentación oficial de Plastimatch](https://plastimatch.org/plastimatch.html)
 - [Documentación oficial de NumPy](https://numpy.org/doc/)
 - [Documentación oficial de pydicom](https://pydicom.github.io/pydicom/stable/)
+- [Documentación oficial de Plastimatch](https://plastimatch.org/plastimatch.html)
