@@ -7,7 +7,7 @@ Convierte tanto volúmenes CT como máscaras de segmentación (SEG), preservando
 
 Funciona tanto para un solo paciente como para múltiples casos organizados en una estructura de carpetas.
 
-> Este es el primer paso del flujo principal para poder extraer y analizar características radiómicas.
+> Este es el **primer paso** del flujo principal para poder extraer y analizar características radiómicas.
 
 ---
 
