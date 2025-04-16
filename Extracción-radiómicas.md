@@ -1,4 +1,4 @@
-# 📊 Extracción de características radiómicas (pyradiomics)
+# 📊 Extracción de características radiómicas
 
 ## ¿Qué hace este script?
 
