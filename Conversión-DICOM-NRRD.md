@@ -30,7 +30,7 @@ Selecciona la opción `Convertir DICOM a NRRD`.
 También puedes llamar esta funcionalidad directamente con:
 
 ```bash
-python main.py --convert-dicom
+python main.py --convert
 ```
 
 ---
