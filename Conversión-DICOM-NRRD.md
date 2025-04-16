@@ -3,11 +3,11 @@
 ## ¿Qué hace este script?
 
 Este módulo permite convertir imágenes médicas en formato DICOM a formato NRRD.  
-Convierte tanto volúmenes CT como máscaras de segmentación (SEG), preservando su geometría (espaciado, dirección y origen).  
+Convierte tanto volúmenes CT como máscaras de segmentación (SEG), preservando su geometría (espaciado, dirección y origen).
 
-Funciona tanto para un solo paciente como de forma automática para múltiples casos en una estructura de carpetas.
+Funciona tanto para un solo paciente como para múltiples casos organizados en una estructura de carpetas.
 
-> Este es el primer paso del flujo principal para poder extraer y estudiar características radiómicas
+> Este es el primer paso del flujo principal para poder extraer y analizar características radiómicas.
 
 ---
 
@@ -15,15 +15,17 @@ Funciona tanto para un solo paciente como de forma automática para múltiples c
 
 ### 🖥️ Opción 1: Menú interactivo
 
-Ejecuta desde la raíz del repositorio:
+Ejecuta el siguiente comando desde la raíz del repositorio:
 
 ```bash
 python main.py
 ```
 
-Selecciona la opción `Convertir DICOM a NRRD`.
+A continuación, selecciona la opción `Convertir DICOM a NRRD` en el menú principal:
 
----
+<a> 
+   <img width="600px" src="https://github.com/user-attachments/assets/54d16e28-819a-41c4-8280-957b6760646b" alt="Captura menú aplicación opción Convertir DICOM a NRRD" />
+</a>
 
 ### ⚙️ Opción 2: Ejecución directa
 
@@ -35,71 +37,93 @@ python main.py --convert
 
 ---
 
-## 🧪 Ejemplo práctico
+## Ejemplo práctico
 
-### 1️⃣ Conversión de un solo caso
+### 📙 Conversión de un solo caso
+
+Una vez iniciado el script, simplemente sigue el flujo que se propone a través de la consola.
+
+> Usaremos de ejemplo el caso del paciente `RIDER-1129164940-POST`, incluido en la carpeta `data\1.- Correccion de estructura` del repositorio:
 
 ```plaintext
-Introduce la ruta de la carpeta con imágenes CT (dicom): C:\...\CT
-Introduce la ruta de la carpeta con la segmentación (dicom): C:\...\SEG
-Introduce la ruta donde guardar los archivos convertidos: C:\...\salida
-Introduce el nombre de la carpeta de salida: PACIENTE_001
+Introduce el número de casos a convertir: 1
+
+Introduce la ruta de la carpeta con imágenes CT (dicom): C:\Users\user\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\CT
+Introduce la ruta de la carpeta con la segmentación (dicom): C:\Users\user\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\SEG
+Introduce la ruta donde guardar los archivos convertidos: C:\Users\user\Downloads
+Introduce el nombre de la carpeta de salida: EJEMPLO_001
 
     [~] Procesando imágenes CT...
-    [√] CT convertida → C:/.../salida/PACIENTE_001/PACIENTE_001_CT.nrrd
+    [√] CT convertida → C:/Users/user/Downloads/EJEMPLO_001/EJEMPLO_001_CT.nrrd
 
     [~] Procesando segmentación...
-    [√] SEG convertida y reescalada → C:/.../salida/PACIENTE_001/PACIENTE_001_SEG_MASK.nrrd
+    [√] SEG convertida y reescalada → C:/Users/user/Downloads/EJEMPLO_001/EJEMPLO_001_SEG_MASK.nrrd
 
     [√] Proceso completado.
+
+Presiona ENTER cuando hayas finalizado.
 ```
 
-### ♻️ Conversión masiva de múltiples casos
+### 📚 Conversión de múltiples casos
+
+Una vez iniciado el script, simplemente sigue el flujo que se propone a través de la consola.
+
+> Usaremos de ejemplo todos los casos de la carpeta `data\1.- Correccion de estructura` del repositorio:
+>
+> 📁 **Nota:** Para facilitar el proceso y asegurar el correcto funcionamiento del código, se espera que la estructura de carpetas sea la siguiente (los nombres pueden variar, pero se deberá seguir una estructura lo más parecida posible):
+> 
+> ```
+>    CASOS/
+>    │── PACIENTE_1-POST/
+>    │   │── CT/
+>    │   │   │── img1.dcm
+>    │   │   └── ...
+>    │   └── SEG/
+>    │       └── seg.dcm
+>    │── PACIENTE_1-PRE/
+>    │   │── CT/
+>    │   │   │── img1.dcm
+>    │   │   └── ...
+>    │   └── SEG/
+>    │       └── seg.dcm
+>    ...
+> ```
 
 ```plaintext
-Introduce la ruta a la carpeta raíz con los casos de los pacientes a convertir: C:\...\PACIENTES
-Introduce la ruta de salida de la conversión: C:\...\CONVERTIDOS
+Introduce el número de casos a convertir: 6
 
-Procesando paciente: PACIENTE_001
-    CT detectado en: C:\...\PACIENTES\PACIENTE_001\CT
-    SEG detectado en: C:\...\PACIENTES\PACIENTE_001\SEG
-    [√] CT convertida → ...
-    [√] SEG convertida y reescalada → ...
+    (Recordatorio de la estructura sugerida)
 
-Procesando paciente: PACIENTE_002
-...
+Introduce la ruta a la carpeta raíz con los casos de los pacientes a convertir: C:\Users\user\Downloads\tfg-radiomicas\data\1.- Correccion de estructura
+Introduce la ruta de salida de la conversión: C:\Users\user\Downloads\tfg-radiomicas\data\2.- Conversion
+
+Procesando paciente: RIDER-1129164940-POST
+    CT detectado en: C:\Users\rupg2\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\CT
+    SEG detectado en: C:\Users\rupg2\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\SEG
+
+    [~] Procesando imágenes CT...
+    [√] CT convertida → C:/Users/rupg2/Downloads/tfg-radiomicas/data/2.- Conversion/RIDER-1129164940-POST/RIDER-1129164940-POST_CT.nrrd
+
+    [~] Procesando segmentación...
+    [√] SEG convertida y reescalada → C:/Users/rupg2/Downloads/tfg-radiomicas/data/2.- Conversion/RIDER-1129164940-POST/RIDER-1129164940-POST_SEG_MASK.nrrd
+
+    (Conversión del resto de casos...)
 
     [√] Proceso completado.
+
+Presiona ENTER cuando hayas finalizado.
 ```
 
-> 📁 Se espera que la estructura de carpetas sea la siguiente:
-
-```
-PACIENTES/
-│── PACIENTE_1/
-│   │── CT/
-│   │   └── *.dcm
-│   └── SEG/
-│       └── *.dcm
-│── PACIENTE_2/
-│   └── ...
-```
+Este script es esencial, ya que pyradiomics necesita trabajar con archivos `NRRD` para poder extraer características radiómicas.  
+Gracias a este proceso, es posible convertir de forma rápida y sencilla todos los archivos DICOM de los distintos pacientes.
 
 ---
 
 ## Consideraciones adicionales
 
 - El script usa `plastimatch` para convertir los CT a NRRD.
-- Solo se procesa el primer archivo `.dcm` válido de segmentación encontrado.
 - La segmentación es binarizada automáticamente (`1` para región segmentada, `0` para fondo).
 - El resampleo garantiza que la segmentación final esté alineada con la imagen CT.
-
----
-
-## Requisitos
-
-- [`plastimatch`](https://plastimatch.org/) instalado y accesible desde la línea de comandos.
-- Python packages: `SimpleITK`, `pydicom`, `numpy`, etc.
 
 ---
 
