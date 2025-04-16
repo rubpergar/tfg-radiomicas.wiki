@@ -8,7 +8,7 @@ Utiliza la librería `pyradiomics` y permite trabajar tanto con un solo paciente
 
 Las características extraídas pueden visualizarse por consola o guardarse automáticamente en un archivo `.csv`.
 
-> Este script es el segundo paso del flujo de trabajo, tras la conversión de los archivos DICOM a NRRD.
+> Este script es el **segundo paso** del flujo de trabajo, tras la conversión de los archivos DICOM a NRRD.
 
 ---
 
@@ -85,9 +85,6 @@ Presiona ENTER cuando hayas finalizado la lectura.
 ### 📚 Extracción de múltiples casos
 
 Una vez iniciado el script, simplemente sigue las instrucciones que aparecen en pantalla.
-
- 
-
 
 > Este modo permite procesar automáticamente todos los pacientes dentro de una carpeta raíz. 
 > 
