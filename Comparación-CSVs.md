@@ -85,4 +85,4 @@ Este script es especialmente útil para verificar la consistencia de resultados 
 
 ## Recursos relacionados
 
-- [Documentación oficial del módulo `csv`](https://docs.python.org/3/library/csv.html)
+- [Documentación oficial del módulo csv](https://docs.python.org/3/library/csv.html)
