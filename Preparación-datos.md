@@ -42,7 +42,7 @@ python main.py --merge-csv
 
 ## Ejemplo práctico
 
-Una vez iniciado el script, simplemente sigue las instrucciones que aparecen en pantalla.
+Una vez iniciado el script, simplemente sigue el flujo que se propone a través de la consola.
 
 > Se usará como ejemplo la carpeta `data\3.- Radiomicas` obtenida en el paso anterior:
 
