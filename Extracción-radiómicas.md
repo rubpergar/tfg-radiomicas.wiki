@@ -118,6 +118,8 @@ Procesando paciente: RIDER-1129164940-POST
 Presiona ENTER cuando hayas finalizado.
 ```
 
+> Tras este proceso de conversión, se copiarán todos los resultados de la conversión en la carpeta `3.- Radiomicas` para poder seguir realizando la guía de forma más ordenada y modularizada.
+
 Este paso es el principal de todo este flujo, ya que es el encargado de obtener las características radiómicas de todos los casos que se le hayan pasado.
 
 ---
