@@ -42,7 +42,7 @@ python main.py --extract
 
 ### 📙 Extracción de un solo caso
 
-Una vez iniciado el script, simplemente sigue las instrucciones que aparecen en pantalla.
+Una vez iniciado el script, simplemente sigue el flujo que se propone a través de la consola.
 
 > Se usará como ejemplo el paciente `RIDER-1129164940-POST`, previamente convertido y guardado en `data\2.- Conversion`:
 
@@ -84,7 +84,7 @@ Presiona ENTER cuando hayas finalizado la lectura.
 
 ### 📚 Extracción de múltiples casos
 
-Una vez iniciado el script, simplemente sigue las instrucciones que aparecen en pantalla.
+Una vez iniciado el script, simplemente sigue el flujo que se propone a través de la consola.
 
 > Este modo permite procesar automáticamente todos los pacientes dentro de una carpeta raíz. 
 > 
