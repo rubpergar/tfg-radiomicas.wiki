@@ -77,4 +77,4 @@ Este script resulta útil para validar si dos imágenes NRRD son idénticas, o s
 ## Recursos relacionados
 
 - [Documentación oficial de PyNRRD](https://pynrrd.readthedocs.io/)
-- [Documentación oficial de numpy](https://numpy.org/doc/)
+- [Documentación oficial de NumPy](https://numpy.org/doc/)
