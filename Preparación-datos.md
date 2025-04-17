@@ -12,7 +12,7 @@ Realiza las siguientes tareas, de forma interactiva:
 
 > Este script representa el **tercer paso** del flujo de trabajo, tras la extracción de las características individuales.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -38,7 +38,7 @@ También puedes llamar esta funcionalidad directamente con:
 python main.py --merge-csv
 ```
 
----
+‎ 
 
 ## Ejemplo práctico
 
@@ -95,7 +95,7 @@ Gracias a este paso habremos generado los siguientes archivos:
 - `radiomicas_combinadas_normalizado.csv`: características reescaladas/normalizadas.
 - `radiomicas_combinadas_normalizado_diferencia.csv`: diferencia absoluta entre PRE y POST por paciente.
 
----
+‎ 
 
 ## Consideraciones adicionales
 
@@ -103,7 +103,7 @@ Gracias a este paso habremos generado los siguientes archivos:
 - Las características con desviación estándar cercana a cero son las **más estables** entre ambos estudios
 - Si no hay coincidencia PRE-POST, el paciente se ignora del cálculo de diferencias.
 
----
+‎ 
 
 ## Recursos relacionados
 
