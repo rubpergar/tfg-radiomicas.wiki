@@ -23,7 +23,7 @@ Selecciona posteriormente la opción `Comparar NRRDs`:
    <img width="600px" src="https://github.com/user-attachments/assets/ab945062-3f3f-4a8a-935d-e829d957b60c" alt="Captura menú aplicación opción Comparar NRRDs" />
 </a>
 
-‎ 
+---
 
 ### ⚙️ Opción 2: Ejecución directa mediante argumentos
 
