@@ -87,7 +87,6 @@ En este repositorio, solo dispondremos de tres pacientes con sus dos respectivos
 > 
 > Este material se ha utilizado **exclusivamente con fines educativos y de investigación** en el contexto de esta guía.  
 > 
-> 📜 Más información sobre la licencia:  
-> 🔗 [Creative Commons BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)  
+> Más información sobre la licencia: [Creative Commons BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)  
 
 Debido al formato en el que se proporciona esta base de datos (similar al presente en [`data/0.- Archivos originales`](https://github.com/rubpergar/tfg-radiomicas/tree/main/data/0.-%20Archivos%20originales)), se ha hecho una corrección de la estructura en [`data/1.- Correccion de estructura`](https://github.com/rubpergar/tfg-radiomicas/tree/main/data/1.-%20Correccion%20de%20estructura) para facilitar el uso de estos datos y simplificar el proceso de ejemplo en la guía de uso.
