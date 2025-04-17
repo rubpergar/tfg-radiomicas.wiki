@@ -4,7 +4,7 @@
 
 Este módulo permite leer archivos DICOM (`.dcm`), visualizar su contenido por consola y exportarlo como texto plano si se desea.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -30,7 +30,7 @@ Si prefieres lanzar directamente el script correspondiente sin pasar por el men�
 python main.py --read-dicom
 ```
 
----
+‎ 
 
 ## Ejemplo práctico
 
@@ -57,7 +57,7 @@ Presiona ENTER cuando hayas finalizado la lectura.
 
 De esta forma, se puede leer fácilmente el contenido de un archivo DICOM y guardarlo en un documento de texto `.txt` si fuera necesario.
 
----
+‎ 
 
 ## Recursos relacionados
 
