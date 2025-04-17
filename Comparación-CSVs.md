@@ -6,7 +6,7 @@ Este módulo permite comparar dos archivos CSV y detectar posibles diferencias e
 Para cada fila con discrepancias, se calcula la variación porcentual entre los valores numéricos.  
 Además, se muestra un resumen con el número total de diferencias detectadas y la variación promedio.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -34,7 +34,7 @@ También puedes lanzar directamente esta funcionalidad mediante:
 python main.py --compare-csv
 ```
 
----
+‎ 
 
 ## Ejemplo práctico
 
@@ -73,7 +73,7 @@ Presiona ENTER cuando hayas finalizado la lectura.
 
 Este script es especialmente útil para verificar la consistencia de resultados generados a lo largo del flujo de trabajo, asegurando que no haya cambios inesperados entre versiones de un mismo análisis.
 
----
+‎ 
 
 ## Consideraciones adicionales
 
@@ -81,7 +81,7 @@ Este script es especialmente útil para verificar la consistencia de resultados 
 - Si uno de los valores numéricos es `0`, se evita la división por cero y se marca como "Indefinido".
 - Si un valor no puede convertirse a número, se considera "Texto o encabezado" y no se calcula variación.
 
----
+‎ 
 
 ## Recursos relacionados
 
