@@ -9,7 +9,7 @@ Funciona tanto para un solo paciente como para múltiples casos organizados en u
 
 > Este es el **primer paso** del flujo principal para poder extraer y analizar características radiómicas.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -35,7 +35,7 @@ También puedes llamar esta funcionalidad directamente con:
 python main.py --convert
 ```
 
----
+‎ 
 
 ## Ejemplo práctico
 
@@ -117,7 +117,7 @@ Presiona ENTER cuando hayas finalizado.
 Este script es esencial, ya que pyradiomics necesita trabajar con archivos `NRRD` para poder extraer características radiómicas.  
 Gracias a este proceso, es posible convertir de forma rápida y sencilla todos los archivos DICOM de los distintos pacientes.
 
----
+‎ 
 
 ## Consideraciones adicionales
 
@@ -125,7 +125,7 @@ Gracias a este proceso, es posible convertir de forma rápida y sencilla todos l
 - La segmentación es binarizada automáticamente (`1` para región segmentada, `0` para fondo).
 - El resampleo garantiza que la segmentación final esté alineada con la imagen CT.
 
----
+‎ 
 
 ## Recursos relacionados
 
