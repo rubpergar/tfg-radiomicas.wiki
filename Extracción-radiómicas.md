@@ -136,5 +136,4 @@ Este paso es el principal de todo este flujo, ya que es el encargado de obtener 
 
 - [Documentación oficial del módulo csv](https://docs.python.org/3/library/csv.html)
 - [Documentación oficial de pyradiomics](https://pyradiomics.readthedocs.io/en/latest/)
-
 ‎ 
