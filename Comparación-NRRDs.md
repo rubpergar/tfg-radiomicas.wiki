@@ -5,7 +5,7 @@
 Este módulo permite comparar dos archivos NRRD (`.nrrd`) y verificar si son iguales tanto en contenido (datos) como en la cabecera (metadatos).  
 Se muestra un resumen indicando si hay diferencias, y en caso de existir, se detallan los campos que no coinciden.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -23,7 +23,7 @@ Selecciona posteriormente la opción `Comparar NRRDs`:
    <img width="600px" src="https://github.com/user-attachments/assets/ab945062-3f3f-4a8a-935d-e829d957b60c" alt="Captura menú aplicación opción Comparar NRRDs" />
 </a>
 
----
+‎ 
 
 ### ⚙️ Opción 2: Ejecución directa mediante argumentos
 
@@ -33,9 +33,9 @@ También puedes ejecutar esta funcionalidad directamente con:
 python main.py --compare-nrrd
 ```
 
----
+‎ 
 
-## 🧪 Ejemplo práctico
+## Ejemplo práctico
 
 > En este ejemplo, vamos a comparar dos archivos NRRD distintos:  
 > RIDER-1129164940-PRE_CT.nrrd y RIDER-1129164940-POST_CT.nrrd ubicados en la carpeta \data\2.- Conversion
@@ -66,13 +66,13 @@ Presiona ENTER cuando hayas finalizado la lectura.
 
 Este script resulta útil para validar si dos imágenes NRRD son idénticas, o si existen diferencias relevantes en su estructura o metainformación.
 
----
+‎ 
 
 ## Consideraciones adicionales
 
 - La comparación de cabeceras se realiza campo por campo, excluyendo `modification_time` para evitar falsos positivos.
 
----
+‎ 
 
 ## Recursos relacionados
 
