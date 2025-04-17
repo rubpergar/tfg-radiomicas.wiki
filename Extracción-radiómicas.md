@@ -10,7 +10,7 @@ Las características extraídas pueden visualizarse por consola o guardarse auto
 
 > Este script es el **segundo paso** del flujo de trabajo, tras la conversión de los archivos DICOM a NRRD.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -36,7 +36,7 @@ También puedes llamar esta funcionalidad directamente con:
 python main.py --extract
 ```
 
----
+‎ 
 
 ## Ejemplo práctico
 
@@ -122,7 +122,7 @@ Presiona ENTER cuando hayas finalizado.
 
 Este paso es el principal de todo este flujo, ya que es el encargado de obtener las características radiómicas de todos los casos que se le hayan pasado.
 
----
+‎ 
 
 ## Consideraciones adicionales
 
@@ -130,9 +130,11 @@ Este paso es el principal de todo este flujo, ya que es el encargado de obtener 
 - Ambos archivos, CT y SEG, deben estar correctamente alineados.
 > De estas 2 cosas se encarga el paso anterior [🧾 Conversión imágenes a NRRD](https://github.com/rubpergar/tfg-radiomicas/wiki/Conversi%C3%B3n-DICOM-NRRD)  
 
----
+‎ 
 
 ## Recursos relacionados
 
 - [Documentación oficial del módulo csv](https://docs.python.org/3/library/csv.html)
 - [Documentación oficial de pyradiomics](https://pyradiomics.readthedocs.io/en/latest/)
+
+‎ 
