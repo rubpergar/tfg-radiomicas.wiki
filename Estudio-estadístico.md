@@ -12,7 +12,7 @@ Solo se seleccionan las características que cumplen los umbrales definidos por 
 
 > Este script representa el **cuarto paso** del flujo de trabajo, tras haber combinado y normalizado las características.
 
----
+‎ 
 
 ## Cómo se usa
 
@@ -38,7 +38,7 @@ También puedes llamar esta funcionalidad directamente con:
 python main.py --stats
 ```
 
----
+‎ 
 
 ## Ejemplo práctico
 
@@ -72,7 +72,7 @@ Presiona ENTER cuando hayas finalizado la lectura.
 
 Gracias a este paso, habremos generado un archivo `mejores_radiomicas.csv` que contiene solo las características que superan los filtros introducidos. De esta forma, podremos estudiar estas características obtenidas e ir ajustando los umbrales para obtener aquello que nos interese.
 
----
+‎ 
 
 ## Consideraciones adicionales
 
@@ -81,7 +81,7 @@ Gracias a este paso, habremos generado un archivo `mejores_radiomicas.csv` que c
 - Un p-valor **alto** indica que **no hay diferencias significativas**, lo cual es deseable si buscamos características estables.
 - Se incluye una fila final con los umbrales aplicados bajo la clave `__umbrales__`.
 
----
+‎ 
 
 ## Recursos relacionados
 
