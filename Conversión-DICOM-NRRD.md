@@ -98,14 +98,14 @@ Introduce la ruta a la carpeta raíz con los casos de los pacientes a convertir:
 Introduce la ruta de salida de la conversión: C:\Users\user\Downloads\tfg-radiomicas\data\2.- Conversion
 
 Procesando paciente: RIDER-1129164940-POST
-    CT detectado en: C:\Users\rupg2\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\CT
-    SEG detectado en: C:\Users\rupg2\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\SEG
+    CT detectado en: C:\Users\user\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\CT
+    SEG detectado en: C:\Users\user\Downloads\tfg-radiomicas\data\1.- Correccion de estructura\RIDER-1129164940-POST\SEG
 
     [~] Procesando imágenes CT...
-    [√] CT convertida → C:/Users/rupg2/Downloads/tfg-radiomicas/data/2.- Conversion/RIDER-1129164940-POST/RIDER-1129164940-POST_CT.nrrd
+    [√] CT convertida → C:/Users/user/Downloads/tfg-radiomicas/data/2.- Conversion/RIDER-1129164940-POST/RIDER-1129164940-POST_CT.nrrd
 
     [~] Procesando segmentación...
-    [√] SEG convertida y reescalada → C:/Users/rupg2/Downloads/tfg-radiomicas/data/2.- Conversion/RIDER-1129164940-POST/RIDER-1129164940-POST_SEG_MASK.nrrd
+    [√] SEG convertida y reescalada → C:/Users/user/Downloads/tfg-radiomicas/data/2.- Conversion/RIDER-1129164940-POST/RIDER-1129164940-POST_SEG_MASK.nrrd
 
     (Conversión del resto de casos...)
 
